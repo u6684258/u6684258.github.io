@@ -4,7 +4,7 @@ layout: page
 {{ content }}
 {% capture archive_content %}
 {% if page.jekyll-theme-WuK.archive.posts_count.enable %}
-## 博文目录 · Blog posts ({{ site.posts.size }})
+{{ site.posts.size }}{{ page.jekyll-theme-WuK.archive.posts_count.append }}
 {% endif %}
 
 {% assign count = 1 %}
@@ -44,7 +44,6 @@ pie
 ## <span class="fa-layers fa-fw"><i class="fas fa-folder-open"></i>{% if page.jekyll-theme-WuK.archive.year_count %}<span class="fa-layers-counter">{{ counts[i] }}</span>{% endif %}</span> {{ year }}{% assign i = i | plus: 1 %}
 
 {% endif %}
-{% assign zh = post.title_zh | default: post.title %}{% assign en = post.title_en %}{% case post.title %}{% when 'initial_post' %}{% assign zh = '我的第一篇博客' %}{% assign en = 'My First Blog Post' %}{% when '从零开始编写Transformers（pytorch）' %}{% assign zh = '从零开始编写 Transformer（PyTorch）' %}{% assign en = 'Building a Transformer from Scratch in PyTorch' %}{% endcase %}
-- *{{ post.date | date: "%Y-%m-%d" }}* <a href="{{ post.url | relative_url | escape }}"><span lang="zh-Hans">{{ zh | escape }}</span>{% if en %}<br><span lang="en">{{ en | escape }}</span>{% endif %}</a>{% endfor %}
+- *{{ post.date | date_to_string }}* [{{ post.title }}]({{ post.url | relative_url }}){% endfor %}
 {% endcapture %}
 {{ archive_content | markdownify }}

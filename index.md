@@ -1,18 +1,18 @@
 ---
 layout: home
 ---
-## Ming Blog
-欢迎来到我的博客
+## Ming’s Blog
+Welcome to my blog!
 
 <div id="guidance_to_menu">
-点击右上脚按钮打开菜单看看吧～
+Open the menu in the top right to explore.
 </div>
 <!-- .slide -->
 
-### about me
+### About me
 <!-- .slide -->
 <div id="up-left">
-Hi there! My name is Ming, located at Australia National University, Canberra, Australia.
+Hi there! My name is Ming, based at the Australian National University, Canberra, Australia.
 
 I am currently in my 4th year of Bachelor of Advanced Computing (R&D) and Bachelor of Actuarial Studies.
 </div>
@@ -26,17 +26,11 @@ I have a broad interest in deep learning and AI, and how to apply these advanced
     font-size: 50%;
 }
 #up-left {
-    bottom: 0;
-    left: 0;
-    position: fixed;
-    right: 0;
+    font-size: 80%;
     text-align: left;
 }
 #bottom-left {
-    top: 0;
-    left: 0;
-    position: fixed;
-    right: 0;
+    font-size: 80%;
     text-align: left;
 }
 </style>

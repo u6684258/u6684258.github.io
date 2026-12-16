@@ -12,10 +12,7 @@ source "https://rubygems.org"
 # gem "minima", "~> 2.5"
 # If you want to use GitHub Pages, remove the "gem "jekyll"" above and
 # uncomment the line below. To upgrade, run `bundle update github-pages`.
-gem "github-pages", group: :jekyll_plugins
-
-# github-pages 209 pins Jekyll 3.9.0, which predates the Ruby 3.3 Logger fix.
-gem "logger", "1.5.3"
+gem "github-pages", "232", group: :jekyll_plugins
 # If you have any plugins, put them here!
 group :jekyll_plugins do
 #  gem "jekyll-remote-theme"

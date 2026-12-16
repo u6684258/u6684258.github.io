@@ -26,7 +26,7 @@ layout: comments
     {% if page.jekyll-theme-WuK.post.tags.enable %}
     {% if page.tags.size > 0 %}
     {{ page.jekyll-theme-WuK.post.tags.prepend }}
-    {{ page.tags | array_to_sentence_string }}
+    {{ page.tags | array_to_sentence_string | replace: "程序设计", "Programming" }}
     {% endif %}
     {% endif %}
     {{ page.jekyll-theme-WuK.post.copyright }}

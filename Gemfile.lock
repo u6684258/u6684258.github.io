@@ -70,7 +70,8 @@ GEM
       kramdown (= 2.3.0)
       kramdown-parser-gfm (= 1.1.0)
       liquid (= 4.0.3)
-      mercenary (~> 0.3)
+      logger (1.5.3)
+    mercenary (~> 0.3)
       minima (= 2.5.1)
       nokogiri (>= 1.10.4, < 2.0)
       rouge (= 3.23.0)
@@ -258,6 +259,7 @@ PLATFORMS
 
 DEPENDENCIES
   github-pages
+  logger (= 1.5.3)
   tzinfo
   tzinfo-data
   wdm

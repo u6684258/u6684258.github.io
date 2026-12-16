@@ -5,7 +5,7 @@ layout: home
 欢迎来到我的博客
 
 <div id="guidance_to_menu">
-<a href="/archive/">博文目录 · All posts</a>
+点击右上脚按钮打开菜单看看吧～
 </div>
 <!-- .slide -->
 

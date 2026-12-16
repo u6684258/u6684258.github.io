@@ -1,10 +1,10 @@
 title: Ming # 站点标题
 description: | # 头像背后的信息（html格式），<br/>代表换行
-  Australia National University<br/>
-  高级计算机(honor)(R&D)<br/>
-  & 精算 双学位<br/>
-  日本語を勉強中〜<br/>
-  爱好：⛷ & 🏹 & 🎸<br/>
+  Australian National University<br/>
+  Advanced Computing (Honours, R&amp;D)<br/>
+  &amp; Actuarial Studies (double degree)<br/>
+  Learning Japanese<br/>
+  Hobbies: ⛷ & 🏹 & 🎸<br/>
   yoasobi & zutomayo <br/>
   <a href="mailto:i@mingyu.hao@anu.edu.au">
     <i class="fas fa-envelope"></i>
@@ -94,29 +94,30 @@ defaults: # 将所有配置选项使用<https://jekyllrb.com/docs/configuration/
                     "night": "for(let i=7; i<16; ++i) if(document.body.classList.contains(`theme-base-0`+i.toString(16))) { document.body.classList.remove(`theme-base-0`+i.toString(16)); document.body.classList.add(`theme-base-0`+((i-6)%9+7).toString(16)); break; }",
                     "content": {
                       "link": ["https:\/\/jekyll-theme-WuK.wu-kan.cn"],
-                      "skin": ["要换成我的朋友吗？", "让她放个假吧~"],
+                      "welcome": "Welcome to my blog!",
+                      "skin": ["Want to meet my friend?", "Time for a break!"],
                       "hidden": true,
                       "custom": [{
                         "selector": "a",
                         "type": "link",
                       }, {
                         "selector": ".sidebar-toggle",
-                        "text": "打开侧边栏叭~"
+                        "text": "Open the sidebar"
                       }, {
                         "selector": ".effect-info",
-                        "text": "哇，你发现了什么！"
+                        "text": "What did you find?"
                       }, {
                         "selector": "#sidebar-search-input",
-                        "text": "想搜索什么呢？很多干货哦！"
+                        "text": "What would you like to read?"
                       }, {
                         "selector": "#toc",
-                        "text": "这是目录~"
+                        "text": "Table of contents"
                       }, {
                         "selector": ".page-title",
-                        "text": "这是标题~"
+                        "text": "Page title"
                       }, {
                         "selector": ".v",
-                        "text": "评论没有审核，要对自己的发言负责哦~"
+                        "text": "Comments are unmoderated. Please post responsibly."
                       }]
                     },
                     "model": [
@@ -229,11 +230,11 @@ defaults: # 将所有配置选项使用<https://jekyllrb.com/docs/configuration/
               enable: true
               img: https://i.loli.net/2021/01/14/H5KXutj1Md3BYpO.jpg # 头像的地址
             nav: # 导航部分的内容，你也可以自己增加文字、图标（来自fontawesome）和对应的链接
-              - title: '<i class="fas fa-home fa-fw"></i> 首页'
+              - title: '<i class="fas fa-home fa-fw"></i> Home'
                 href: /
-              - title: '<i class="fas fa-archive fa-fw"></i> 博文'
+              - title: '<i class="fas fa-archive fa-fw"></i> Posts'
                 href: /archive/
-              - title: '<i class="fas fa-tags fa-fw"></i> 归档'
+              - title: '<i class="fas fa-tags fa-fw"></i> Tags'
                 href: /tags/
             simple_jekyll_search: # 侧边栏的全站搜索
               enable: true
@@ -253,7 +254,7 @@ defaults: # 将所有配置选项使用<https://jekyllrb.com/docs/configuration/
                 </style>
                 <input
                   id="sidebar-search-input"
-                  placeholder="搜索博文"
+                  placeholder="Search posts"
                 />
                 <ol
                   id="sidebar-search-results-container"
@@ -334,16 +335,16 @@ defaults: # 将所有配置选项使用<https://jekyllrb.com/docs/configuration/
                   <i class="fas fa-cog fa-spin fa-fw"></i>
                   <span id="run_time_day">
                     <i class="fas fa-spinner fa-pulse"></i>
-                  </span>天
+                  </span>d 
                   <span id="run_time_hour">
                     <i class="fas fa-spinner fa-pulse"></i>
-                  </span>时
+                  </span>h 
                   <span id="run_time_minute">
                     <i class="fas fa-spinner fa-pulse"></i>
-                  </span>分
+                  </span>m 
                   <span id="run_time_second">
                     <i class="fas fa-spinner fa-pulse"></i>
-                  </span>秒
+                  </span>s
                   <script>
                     setInterval(function (d,h,m,s,b) {
                       function setzero(i) {
@@ -381,13 +382,13 @@ defaults: # 将所有配置选项使用<https://jekyllrb.com/docs/configuration/
                     <i class="fas fa-eye fa-fw"></i>
                     <span id="busuanzi_value_page_pv">
                       <i class="fas fa-spinner fa-pulse"></i>
-                    </span>次
+                    </span> page views
                   </div>
                   <div>
                     <i class="fas fa-paw fa-fw"></i>
                     <span id="busuanzi_value_site_pv">
                       <i class="fas fa-spinner fa-pulse"></i>
-                    </span>枚
+                    </span> site views
                   </div>
                   <script
                     src='https://cdn.jsdelivr.net/npm/busuanzi@2.3.0'
@@ -405,14 +406,14 @@ defaults: # 将所有配置选项使用<https://jekyllrb.com/docs/configuration/
                 <div>
                   <i class="fas fa-copyright fa-fw"></i>
                   2021-2021 Ming <br/>
-                  特别鸣谢：Wuk
+                  Special thanks to WuK
                 </div>
              
             wordcount: # 全站字数统计
               enable: false # 本地调试时建议关闭，非常影响站点生成速度（所需时间与博文数量的平方成正比）
               prepend: <i class="fas fa-user-edit fa-fw"></i>
-              kilo: 千
-              unit: 字
+              kilo: k
+              unit: " characters"
         page:
           masthead: # 显示顶栏
             enable: true
@@ -536,11 +537,11 @@ defaults: # 将所有配置选项使用<https://jekyllrb.com/docs/configuration/
           wordcount: # 统计全文字数
             enable: true
             prepend: <i class="fas fa-file-word fa-fw"></i>
-            unit: 字
+            unit: " characters"
           readtime: # 计算文章阅读时间
             enable: true
             prepend: <i class="fas fa-clock fa-fw"></i>
-            unit: 分
+            unit: " min"
             divided_by: 300 # 正常人的阅读速度大概每分钟三百个字
           # visitor: # 需要引入并开启valine的visitor选项使之开始计数; 可能会和busuanzi统计的有出入
           #   enable: true
@@ -554,11 +555,11 @@ defaults: # 将所有配置选项使用<https://jekyllrb.com/docs/configuration/
             <br/>
             <i class="fab fa-creative-commons-by fa-fw"></i>
             <a
-              href="https://creativecommons.org/licenses/by/4.0/deed.zh"
+              href="https://creativecommons.org/licenses/by/4.0/deed.en"
               rel="license">
               CC BY 4.0
             </a>
-            （除特别声明或转载文章外）
+            (except where otherwise stated or for reposted articles)
         tags:
           pie_chart: # 显示一个标签的饼状统计图，需要引入 mermaid
             enable: true
@@ -569,7 +570,7 @@ defaults: # 将所有配置选项使用<https://jekyllrb.com/docs/configuration/
           group_by: "%b %Y" # 见<https://liquid.bootcss.com/filters/date/>
           posts_count:
             enable: true # 博文数量统计
-            append: 篇博文。长路漫漫！ # 提示语
+            append: " posts and counting." # 提示语
           pie_chart: # 显示一个标签的饼状统计图，需要引入 mermaid
             enable: false
           year_count: true
@@ -624,7 +625,7 @@ defaults: # 将所有配置选项使用<https://jekyllrb.com/docs/configuration/
                 async='async'
                 charset='utf-8'
                 homePageUrl='/'
-                homePageName='回到我的主页'
+                homePageName='Back to my homepage'
               ></script>
 
 compress_html: # <https://github.com/penibelst/jekyll-compress-html>

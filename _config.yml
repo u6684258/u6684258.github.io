@@ -95,11 +95,15 @@ defaults: # 将所有配置选项使用<https://jekyllrb.com/docs/configuration/
                     "content": {
                       "link": ["https:\/\/jekyll-theme-WuK.wu-kan.cn"],
                       "welcome": "Welcome to my blog!",
+                      "referer": "Welcome, visitor from %t!",
+                      "touch": ["Hello!", "Enjoying the blog?"],
+                      "home": "Back to the homepage",
+                      "close": "See you next time!",
                       "skin": ["Want to meet my friend?", "Time for a break!"],
                       "hidden": true,
                       "custom": [{
                         "selector": "a",
-                        "type": "link",
+                        "text": "Open this link",
                       }, {
                         "selector": ".sidebar-toggle",
                         "text": "Open the sidebar"
@@ -405,7 +409,7 @@ defaults: # 将所有配置选项使用<https://jekyllrb.com/docs/configuration/
               - | # Copyright声明
                 <div>
                   <i class="fas fa-copyright fa-fw"></i>
-                  2021-2021 Ming <br/>
+                  2021 Ming <br/>
                   Special thanks to WuK
                 </div>
              

@@ -12,13 +12,13 @@ Open the menu in the top right to explore.
 ### About me
 <!-- .slide -->
 <div id="up-left">
-Hi there! My name is Ming, based at the Australian National University, Canberra, Australia.
-
-I am currently in my 4th year of Bachelor of Advanced Computing (R&D) and Bachelor of Actuarial Studies.
+Hi, I’m Mingyu Hao, a final-year PhD student in the School of Computing at the Australian National University in Canberra.
+<br/><br/>
+I earned a Bachelor of Advanced Computing (R&amp;D) with First Class Honours (H1) and a Bachelor of Actuarial Studies at ANU.
 </div>
 <!-- .slide -->
 <div id="bottom-left">
-I have a broad interest in deep learning and AI, and how to apply these advanced techniques to our daily life. I am also seeking for ways to combine actuarial studies and ML together towards the next generation of financial tools.
+My PhD research explores how machine learning can guide search in automated planning. I’m also interested in combining machine learning and actuarial science to develop financial tools.
 </div>
 
 <style>

@@ -326,6 +326,14 @@ defaults: # 将所有配置选项使用<https://jekyllrb.com/docs/configuration/
                     display: block;
                     margin: 0;
                   }
+                  @media (hover: hover) and (min-width: 48.01rem) {
+                    .sidebar .effect { display: grid; align-items: center; }
+                    .sidebar .effect-info, .sidebar .effect-img {
+                      grid-area: 1 / 1;
+                      position: relative;
+                      height: auto;
+                    }
+                  }
                   @media (hover: none), (max-width: 48rem) {
                     .sidebar .effect-info {
                       position: static;

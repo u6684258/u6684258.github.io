@@ -310,11 +310,34 @@ defaults: # 将所有配置选项使用<https://jekyllrb.com/docs/configuration/
                     perspective: 900px;
                   }
                   .effect-info {
+                    font: 0.83rem/1.35 system-ui, sans-serif;
+                    width: 100%;
+                    visibility: hidden;
                     text-align: center;
                     backface-visibility: hidden;
                     position: absolute;
                     top: 0;
                     transform-style: preserve-3d;
+                  }
+                  .effect:hover .effect-info, .effect:focus-within .effect-info {
+                    visibility: visible;
+                  }
+                  .sidebar .effect-img {
+                    display: block;
+                    margin: 0;
+                  }
+                  @media (hover: none), (max-width: 48rem) {
+                    .sidebar .effect-info {
+                      position: static;
+                      visibility: visible;
+                      margin-top: 0.75rem;
+                    }
+                    .sidebar .effect-right_to_left:hover .effect-img {
+                      transform: none;
+                    }
+                    .sidebar .effect-img {
+                      height: auto;
+                    }
                   }
                   .effect-img {
                     z-index: 11;
@@ -598,6 +621,11 @@ defaults: # 将所有配置选项使用<https://jekyllrb.com/docs/configuration/
             <style>
               .sidebar {
                 line-height: 1.5;
+              }
+              @media (max-width: 48rem) {
+                .reveal .slides #guidance_to_menu { font-size: 90%; }
+                .reveal .slides #up-left, .reveal .slides #bottom-left { font-size: 105%; }
+                .reveal .slides section { padding-inline: 3%; box-sizing: border-box; }
               }
               .reveal .slides {
                 text-align: left;
